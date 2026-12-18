@@ -1,5 +1,4 @@
-# Hi, I'm Katia 👋
-
+# Hi, Its Katia
 **Full-Stack Developer | Information Systems Engineering Student @ ESI-SBA | Cloud Infrastructure & DevOps Enthusiast**
 
 I build scalable REST APIs and real-time services, and I'm growing toward Cloud/DevOps. I follow a "you build it, you run it, you own it" approach.
